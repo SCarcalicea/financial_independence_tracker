@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "556442231669",
+    "project_id": "fin-independence-tracker",
+    "storage_bucket": "fin-independence-tracker.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:556442231669:android:c2bf843567e33aa06fe93c",
+        "android_client_info": {
+          "package_name": "com.flutterflow.finwallet"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "556442231669-smksuih3i832e55np6v2kl7vm2dcbqad.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBL8OCg7pM79ijlZVwyk5a4oW4U-pmZWuI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "556442231669-smksuih3i832e55np6v2kl7vm2dcbqad.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "556442231669-dg025c92pig0b5kkt6dfvisj5vhfths9.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.flutterflow.finwallet"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:556442231669:android:e9690d84c777e64d6fe93c",
+        "android_client_info": {
+          "package_name": "com.single.sourcecode.solutions.financial_independence_tracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "556442231669-smksuih3i832e55np6v2kl7vm2dcbqad.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBL8OCg7pM79ijlZVwyk5a4oW4U-pmZWuI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "556442231669-smksuih3i832e55np6v2kl7vm2dcbqad.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "556442231669-dg025c92pig0b5kkt6dfvisj5vhfths9.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.flutterflow.finwallet"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
